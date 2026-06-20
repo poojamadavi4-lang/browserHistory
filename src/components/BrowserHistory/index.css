@@ -1,0 +1,140 @@
+.item-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px;
+}
+
+.logo-and-titles-card {
+  display: flex;
+  align-items: center;
+}
+
+.ul.list {
+  list-style-type: none;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 10px, 10px, 10px, 10px;
+  border-width: 1px;
+  width: 90%;
+  padding: 20px;
+}
+.search-bar-card {
+  background-color: #3367d6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+.search-input-card {
+  display: flex;
+  align-items: center;
+}
+.container {
+  display: flex;
+  align-items: center;
+  flex-direction: center;
+  margin-top: 100px;
+  height: 100vh;
+}
+
+.item-time {
+  margin-right: 20px;
+  font-family: 'Roboto';
+}
+
+.item-logo {
+  margin-right: 10px;
+  text-align: center;
+  height: 40px;
+}
+
+.item-logo-name {
+  margin-right: 10px;
+  font-family: 'Roboto';
+}
+
+.item-website-name {
+  margin-right: 10px;
+  color: #64748b;
+  font-family: 'Roboto';
+}
+
+.input-box {
+  background-color: #2850a7;
+  font-size: 30px;
+  padding: 10px;
+  border-width: 0px;
+  outline: none;
+  height: 50px;
+  color: white;
+}
+
+.search-logo {
+  background-color: #2850a7;
+  height: 50px;
+  margin-right: 4px;
+}
+
+.error-msg {
+  text-align: center;
+  font-family: 'Roboto';
+  font-size: 30px;
+}
+
+.app.logo {
+  position: fixed;
+  left: 0;
+  margin-left: 10px;
+}
+.button {
+  border-width: 0px;
+  outline: none;
+  background-color: transparent;
+}
+
+.logo-and-titles-card1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media screen and (max-width: 768px) {
+  .app.logo {
+    height: 10px;
+  }
+  .input-box {
+    font-size: 8px;
+    height: 10px;
+  }
+  .search-logo {
+    height: 10px;
+  }
+  .item-logo {
+    height: 20px;
+  }
+  .item-time {
+    font-size: 10px;
+  }
+  .item-logo-name {
+    font-size: 10px;
+  }
+  .item-website-name {
+    font-size: 10px;
+  }
+  .delete.logo {
+    height: 10px;
+  }
+  .logo-and-titles-card1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .container {
+    margin-top: 50px;
+  }
+}
